@@ -38,7 +38,7 @@ Takvim: durum makinesi taslağı 27.12 → yazılım tablosu ve arayüz şeması
 - **Hafta 3:** konu 13, 14, 12 (güvenli yazılım, arayüz, durum makineleri); konu 16, 15, 19. Ardından H4'te yazılım mimarisi taslağı.
 
 **Öğrenme kanıtı:** Diyagram taslakları, hesap sayfaları ve bileşen karşılaştırmaları → Drive (05_Yazılım). Hedef: 13.12.2026.
-Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu) ve kaptan ya da kaptan yardımcısı değerlendirir.
+Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: Durum Tablosu, departmanın denetim sekmesi.
 
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
 OpenCV ile prototip · ışık ve renk kalibrasyonu ölçümü · veri seti hazırlama · uç cihazda çıkarım ve FPS ölçümü · hareketli hedefte nişan alma ·

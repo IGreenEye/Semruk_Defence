@@ -1,9 +1,9 @@
 # Öğrenme Geri Dönüt Raporu – [Konu no ve adı]
 
-**Kimler doldurur:** Mekanik (Meka), Aviyonik (Avi), Yazılım ve Görüntü İşleme (Kodi) departmanları.
-Her eğitim konusu bitince doldurulur ve departman klasörüne kaydedilir (03_Mekanik, 04_Elektronik, 05_Yazılım).
+**Kimler doldurur:** Mekanik, Aviyonik, Yazılım ve Görüntü İşleme departmanlarının üyeleri ve liderleri. Bu süreç ajan sisteminden bağımsızdır.
+**Akış:** Üye raporu departman liderine gider; lider karar verir, kaptan onaylar. Liderin kendi raporuna kaptan karar verir. Ayrıntı: Öğrenme Denetim Akışı (https://claude.ai/artifact/KYRjTEmnL2xZs2AyVSXGHJ). Rapor departman klasörüne kaydedilir (03_Mekanik, 04_Elektronik, 05_Yazılım).
 Dosya adı: `OGR_<Meka/Avi/Kodi>_<konu no>_<ad soyad baş harfleri>`, örnek `OGR_Meka_05_SK`.
-Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın; ajan yalnızca kontrol eder.
+Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın.
 
 **Hazırlayan:** [ad] · **Departman:** [Mekanik / Aviyonik / Yazılım ve Görüntü İşleme] · **Tarih:** [gg.aa.yyyy]
 **Eğitim içeriği:** [eğitim dosyasının adı ve bölümü] · **Öğrenme rehberindeki konu:** [örn. 10 Meka, konu 5]
@@ -20,7 +20,7 @@ Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın;
 
 **Yalnızca kendi departmanının kutusunu doldur; diğer ikisini sil.**
 
-### 3A. Mekanik (Meka)
+### 3A. Mekanik
 - **Problem:** [parkur çizimi -01, şartname ya da M1'den gelen gerçek bir veri ile kurulan soru]
 - **Serbest cisim diyagramı / kinematik çizim:** [ek olarak]
 - **Hesap:**
@@ -32,7 +32,7 @@ Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın;
 - **Birim ve büyüklük mertebesi kontrolü:** [sonuç mantıklı mı, neden]
 - **CAD veya çizim çıktısı (varsa):** [ekran görüntüsü]
 
-### 3B. Aviyonik (Avi)
+### 3B. Aviyonik
 - **Problem:** [Meka'nın kütle/tork tahmini ya da şartname kuralından gelen gerçek bir veri ile kurulan soru]
 - **Şema / blok şema parçası:** [elle ya da araçla çizilmiş; güç, sinyal, e-stop hatları ayrı]
 - **Veri sayfasından okunan değerler:**
@@ -44,7 +44,7 @@ Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın;
 - **Hesap (tork, akım, güç, kablo kesiti vb.):** [formül, değer, birim; marj]
 - **Güvenlik kontrolü:** [e-stop, sigorta, yasak alan açısından ne değişir]
 
-### 3C. Yazılım ve Görüntü İşleme (Kodi)
+### 3C. Yazılım ve Görüntü İşleme
 - **Problem:** [şartnamedeki bir aşama kuralı ya da kamera/menzil verisi ile kurulan soru]
 - **Diyagram:** [aktivite, sekans ya da durum makinesi; şartname kuralı dalları (ceza, menzil, dost/düşman, e-stop, yasak alan, 0°/0°) gösterilmiş]
 - **Hesap (piksel/menzil, FOV, gecikme vb.):**
@@ -67,10 +67,10 @@ Rapor 1–2 sayfadır (ekler hariç). Hesapları ve çizimleri kendin yaparsın;
 1. [ ]
 2. [ ]
 
-## 6. Ajan kullanımı
-- Hangi ajanla çalıştım ve ne için? [örn. Meka – kavram anlatımı ve hesap kontrolü]
+## 6. Yardım ve araç kullanımı
+- Kimden ya da hangi araçtan yardım aldım, ne için? [kitap, video, takım arkadaşı, yapay zekâ, hesap programı]
 - Hesabı ya da çizimi kendim yaptım mı? [evet / kısmen – açıkla]
-- Ajanın bulduğu hata veya düzeltme: [ ]
+- Kontrolde bulunan hata veya düzeltme: [ ]
 
 ## 7. Zorlandığım yerler ve açık sorular
 - [Anlamadığım nokta, çözemediğim adım]
@@ -87,10 +87,11 @@ Sonraki adım: [bir sonraki konu ya da tekrar edilecek yer]
 
 ---
 
-## Değerlendirme (kaptan veya kaptan yardımcısı doldurur)
+## Değerlendirme (üye raporunda departman lideri, lider raporunda kaptan doldurur)
 - Kanıt yeterli mi (3. bölüm): [evet / eksik – ne eksik]
 - Uygulama somut mu (4. bölüm): [evet / hayır]
 - Kaynaklar şartname biçiminde mi: [evet / hayır]
 - Geri bildirim: [ ]
 - Sonuç: [TAMAM / TEKRAR] · Değerlendiren: [ad] · Tarih: [gg.aa.yyyy]
-- Durum Tablosu "Öğrenme Raporları" sekmesine işlendi: [ ]
+- Departmanın denetim sekmesine işlendi (Durum Tablosu, "Denetim – <departman>"): [ ]
+- Kaptan onayı (yalnız üye raporunda): [ONAYLANDI / DÜZELTİLSİN] · Tarih: [gg.aa.yyyy]

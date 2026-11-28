@@ -42,7 +42,7 @@ Bu değerler **ÖN SEÇİM**'dir. Takvim: M1 v1 27.12 → M2 v0 24.01 → 3B mod
 - **Hafta 3:** konu 6, 7, 17; konsept eskizleri. Ardından H4'te M1 v1 Teslim Notu.
 
 **Öğrenme kanıtı:** Her konu için 1 sayfalık "çözülmüş örnek" → Drive (03_Mekanik). Hedef: 13.12.2026.
-Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu) ve kaptan ya da kaptan yardımcısı değerlendirir.
+Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: Durum Tablosu, departmanın denetim sekmesi.
 
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
 Atış tepki kuvveti · titreşim · rulman/mil/civata hesabı · sonlu eleman analizi · GD&T ve toleranslar · imalat yöntemleri ·
