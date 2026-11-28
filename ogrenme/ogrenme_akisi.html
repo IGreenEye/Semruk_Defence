@@ -1,0 +1,223 @@
+<title>Öğrenme Denetim Akışı</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: single reading column; tree on top, two flows, then a column-by-column fill guide */
+:root {
+  --bg: #f4f6f4;
+  --surface: #ffffff;
+  --fg: #19211d;
+  --muted: #56625b;
+  --line: #d3dad5;
+  --uye: #23786a;
+  --uye-soft: #dcefea;
+  --lider: #a8660f;
+  --lider-soft: #f6e7cf;
+  --kaptan: #34478f;
+  --kaptan-soft: #dfe4f5;
+  --ok: #2e7d45;
+  --ok-soft: #d6efdc;
+  --bad: #b3372e;
+  --bad-soft: #f8dbd8;
+  --wait: #8a6a00;
+  --wait-soft: #fbefc4;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121714; --surface: #1a211d; --fg: #e4ebe6; --muted: #9aa8a0; --line: #2f3a34;
+    --uye: #5cc2ae; --uye-soft: #173a33; --lider: #e0a24a; --lider-soft: #3a2b14;
+    --kaptan: #9aaaf0; --kaptan-soft: #232b4a; --ok: #6fcf8a; --ok-soft: #173723;
+    --bad: #f08a80; --bad-soft: #3d1f1c; --wait: #e6c55a; --wait-soft: #3a3214;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121714; --surface: #1a211d; --fg: #e4ebe6; --muted: #9aa8a0; --line: #2f3a34;
+  --uye: #5cc2ae; --uye-soft: #173a33; --lider: #e0a24a; --lider-soft: #3a2b14;
+  --kaptan: #9aaaf0; --kaptan-soft: #232b4a; --ok: #6fcf8a; --ok-soft: #173723;
+  --bad: #f08a80; --bad-soft: #3d1f1c; --wait: #e6c55a; --wait-soft: #3a3214;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+}
+.wrap {
+  max-width: 920px; margin: 0 auto;
+  padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 44px;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1rem; }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 65ch; margin-top: 10px; }
+.eyebrow { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+section { display: grid; gap: 16px; min-width: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.t-uye { color: var(--uye); background: var(--uye-soft); }
+.t-lider { color: var(--lider); background: var(--lider-soft); }
+.t-kaptan { color: var(--kaptan); background: var(--kaptan-soft); }
+
+/* Tree */
+.tree { display: grid; justify-items: center; gap: 0; }
+.node { background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 14px; text-align: center; min-width: 0; }
+.node strong { display: block; font-family: var(--font-display); font-size: 0.98rem; }
+.node span { font-size: 0.82rem; color: var(--muted); }
+.n-kaptan { border-color: var(--kaptan); background: var(--kaptan-soft); }
+.n-lider { border-color: var(--lider); background: var(--lider-soft); width: 100%; }
+.n-uye { border-color: var(--uye); background: var(--uye-soft); width: 100%; }
+.stem { width: 2px; height: 22px; background: var(--line); }
+.edge { font-size: 0.78rem; color: var(--muted); text-align: center; padding: 4px 0; max-width: 46ch; }
+.branches { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%; padding-top: 22px; }
+.branches::before { content: ""; position: absolute; top: 0; left: calc(100% / 6); right: calc(100% / 6); height: 2px; background: var(--line); }
+.branch { position: relative; display: grid; justify-items: center; }
+.branch::before { content: ""; position: absolute; top: -22px; left: 50%; width: 2px; height: 22px; background: var(--line); }
+@media (max-width: 640px) {
+  .branches { grid-template-columns: 1fr; padding-top: 0; padding-left: 18px; border-left: 2px solid var(--line); margin-left: 8px; }
+  .branches::before, .branch::before { display: none; }
+  .branch { justify-items: stretch; }
+}
+
+/* Flows */
+.flow { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; overflow-x: auto; }
+.flow pre.mermaid { margin: 0; display: flex; justify-content: center; background: transparent; }
+.note { font-size: 0.88rem; color: var(--muted); max-width: 70ch; }
+
+/* Fill guide table */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 0.9rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--font-display); font-weight: 600; font-size: 0.82rem; letter-spacing: 0.02em; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+td.step { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--muted); width: 2.5em; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.85em; background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+.col { display: inline-block; min-width: 1.6em; text-align: center; font-weight: 700; font-family: var(--font-display); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-right: 4px; }
+
+/* Status chips */
+.states { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.state { border-radius: 10px; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 4px; }
+.state b { font-family: var(--font-display); }
+.s-wait b { color: var(--wait); } .s-wait { background: var(--wait-soft); border-color: transparent; }
+.s-ok b { color: var(--ok); } .s-ok { background: var(--ok-soft); border-color: transparent; }
+.s-bad b { color: var(--bad); } .s-bad { background: var(--bad-soft); border-color: transparent; }
+.state span { font-size: 0.85rem; color: var(--muted); }
+
+.links { display: flex; flex-wrap: wrap; gap: 10px 20px; font-size: 0.9rem; }
+a { color: var(--kaptan); }
+a:focus-visible { outline: 2px solid var(--kaptan); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Semrük Defence · Öğrenme süreci</div>
+    <h1>Öğrenme Denetim Akışı</h1>
+    <p class="lede">Mekanik, Aviyonik ve Yazılım ve Görüntü İşleme departmanlarında öğrenme raporlarının kimden kime gittiğini ve Durum Tablosu'ndaki denetim sekmesinin hangi adımda nasıl doldurulduğunu gösterir. Süreç ajan sisteminden bağımsızdır.</p>
+  </header>
+
+  <section aria-labelledby="h-tree">
+    <h2 id="h-tree">Kim kimi denetler</h2>
+    <div class="legend">
+      <span class="tag t-kaptan">Kaptan</span>
+      <span class="tag t-lider">Departman lideri</span>
+      <span class="tag t-uye">Üye</span>
+    </div>
+    <div class="tree">
+      <div class="node n-kaptan"><strong>Kaptan · Yusuf Köse</strong><span>Liderlerin raporlarına karar verir · liderlerin üye kararlarını onaylar</span></div>
+      <div class="stem"></div>
+      <div class="branches">
+        <div class="branch">
+          <div class="node n-lider"><strong>Mekanik · Sezen</strong><span>Kendisi de öğrenir · üye raporlarına karar verir</span></div>
+          <div class="stem"></div>
+          <div class="node n-uye"><strong>Mekanik üyeleri</strong><span>Raporu Sezen'e gönderir</span></div>
+        </div>
+        <div class="branch">
+          <div class="node n-lider"><strong>Aviyonik · Sıla Doğan</strong><span>Kendisi de öğrenir · üye raporlarına karar verir</span></div>
+          <div class="stem"></div>
+          <div class="node n-uye"><strong>Aviyonik üyeleri</strong><span>Raporu Sıla'ya gönderir</span></div>
+        </div>
+        <div class="branch">
+          <div class="node n-lider"><strong>Yazılım ve Görüntü İşleme · Eren Aras</strong><span>Kendisi de öğrenir · üye raporlarına karar verir</span></div>
+          <div class="stem"></div>
+          <div class="node n-uye"><strong>Yazılım ve GÖ üyeleri</strong><span>Raporu Eren'e gönderir</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-uye">
+    <h2 id="h-uye">Üye raporu</h2>
+    <p class="note">Üye raporuna lider karar verir, kaptan bu kararı onaylar. Kaptan kararı onaylamazsa rapor üyeye değil lidere döner.</p>
+    <div class="flow">
+<pre class="mermaid">
+flowchart TD
+  A["Üye · Konuyu çalışır<br/>Eğitim Eşleme: PDF ve bölüm"] --> B["Üye · Şablonun kopyasını doldurur<br/>departman klasörüne koyar, bağlantıyı lidere gönderir"]
+  B --> C["Lider · Denetim sekmesine satır açar<br/>A Kişi · B Üye · C Konu no · E Sürüm · F Bağlantı · G Tarih"]
+  C --> D["Lider · Raporu inceler, şablondaki değerlendirmeyi doldurur<br/>I Karar · J Karar notu"]
+  D --> E{"Kaptan · Lider kararını<br/>onaylıyor mu? (K)"}
+  E -- "DÜZELTİLSİN" --> D
+  E -- "ONAYLANDI" --> F{"Karar ne?"}
+  F -- "TEKRAR" --> G["Üye · Raporu düzeltir<br/>yeni satır, Sürüm +1"]
+  G --> C
+  F -- "TAMAM" --> H["Konu tamamlandı<br/>Eğitim Eşleme'deki sayaç artar"]
+</pre>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-lider">
+    <h2 id="h-lider">Lider raporu</h2>
+    <p class="note">Liderin kendi öğrenme raporuna doğrudan kaptan karar verir; ayrıca onay adımı yoktur. Satır liderin kendi departman sekmesine açılır.</p>
+    <div class="flow">
+<pre class="mermaid">
+flowchart TD
+  A["Lider · Konuyu çalışır"] --> B["Lider · Şablonu doldurur, bağlantıyı kaptana gönderir"]
+  B --> C["Lider · Kendi departman sekmesine satır açar<br/>B Lider · C Konu no · E Sürüm · F Bağlantı · G Tarih"]
+  C --> D{"Kaptan · Karar (I)<br/>ve karar notu (J)"}
+  D -- "TEKRAR" --> E["Lider · Raporu düzeltir<br/>yeni satır, Sürüm +1"]
+  E --> C
+  D -- "TAMAM" --> F["Konu tamamlandı"]
+</pre>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-fill">
+    <h2 id="h-fill">Denetim sekmesi nasıl doldurulur</h2>
+    <p class="note">Durum Tablosu'nda her departmanın kendi sekmesi var: <b>Denetim – Mekanik</b>, <b>Denetim – Aviyonik</b>, <b>Denetim – Yazılım ve GÖ</b>. Gri sütunlar (D, H, L) kendiliğinden dolar; elle yazılmaz.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Kim</th><th>Ne zaman</th><th>Sütunlar</th></tr></thead>
+        <tbody>
+          <tr><td class="step">1</td><td><span class="tag t-lider">Lider</span></td><td>Rapor gelince</td><td><span class="col">A</span>Kişi · <span class="col">B</span>Üye ya da Lider · <span class="col">C</span>Konu no · <span class="col">E</span>Sürüm (ilk teslim 1) · <span class="col">F</span>Rapor bağlantısı · <span class="col">G</span>Teslim tarihi</td></tr>
+          <tr><td class="step">2</td><td><span class="tag t-lider">Lider</span> üye raporunda<br/><span class="tag t-kaptan">Kaptan</span> lider raporunda</td><td>Rapor incelenince</td><td><span class="col">I</span>Karar: TAMAM ya da TEKRAR · <span class="col">J</span>Karar notu (eksik ne, ne yapılmalı)</td></tr>
+          <tr><td class="step">3</td><td><span class="tag t-kaptan">Kaptan</span></td><td>Yalnız üye raporunda, lider karar verince</td><td><span class="col">K</span>ONAYLANDI ya da DÜZELTİLSİN</td></tr>
+          <tr><td class="step">4</td><td><span class="tag t-uye">Üye</span> ya da <span class="tag t-lider">Lider</span></td><td>Son durum TEKRAR ise</td><td>Raporu düzeltir; lider yeni satır açar, <span class="col">E</span>Sürüm bir artar. Eski satır silinmez.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Son durum (L) ne anlama gelir</h3>
+    <div class="states">
+      <div class="state"><b>Değerlendirmede</b><span>Satır açıldı, karar (I) henüz yazılmadı.</span></div>
+      <div class="state s-wait"><b>Kaptan onayı bekliyor</b><span>Lider üye raporuna karar verdi; kaptanın K sütunu boş.</span></div>
+      <div class="state s-wait"><b>Lider yeniden değerlendirir</b><span>Kaptan DÜZELTİLSİN dedi; lider I ve J'yi günceller, kaptan K'yi yeniden işaretler.</span></div>
+      <div class="state s-ok"><b>TAMAM</b><span>Konu tamamlandı; Eğitim Eşleme sekmesindeki sayaç bir artar.</span></div>
+      <div class="state s-bad"><b>TEKRAR</b><span>Rapor düzeltilip yeni sürümle tekrar gönderilir.</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-links">
+    <h2 id="h-links">Bağlantılar</h2>
+    <div class="links">
+      <a href="https://docs.google.com/spreadsheets/d/1J5L40ighyc6yNk5d6HG9PGKQnt4cVPj1Y71rhahga14/edit">04 Durum Tablosu (Eğitim Eşleme ve denetim sekmeleri)</a>
+      <a href="https://docs.google.com/document/d/1YOROuysdQ786n1Jfp5u32aMccTL91n8-u21QdBqfWKs/edit">15 Öğrenme Geri Dönüt Raporu Şablonu</a>
+    </div>
+  </section>
+</div>
