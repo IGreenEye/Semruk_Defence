@@ -33,9 +33,6 @@ Sis ÖTR'de yaklaşık **2,1 sayfa** içerik yazar, kapak ve içindekileri hazı
 - **Hafta 2:** konu 4, 5, 8, 9 → Ö0 ÖTR iskeleti ve sayfa bütçesi (06.12); Word/LibreOffice şablon dosyası (Arial 12, Arial Black 14, 1,15, kenar boşlukları).
 - **Hafta 3:** konu 3, 7 → BOM şablonu (sütunlar, fiyat kaynağı, tarih); tutarlılık kontrol listesi.
 
-**Öğrenme kanıtı:** Ürünler → Drive (00_Yönetim). Hedef: 13.12.2026.
-Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu) ve kaptan ya da kaptan yardımcısı değerlendirir.
-
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
 Tedarik ve sipariş takvimi · konfigürasyon yönetimi ayrıntısı · risk kaydı ve puan stratejisi · video ve yarış günü planı.
 ÖTR'den sonra ayrı planla ele alınacak.

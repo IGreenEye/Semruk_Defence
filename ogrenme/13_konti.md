@@ -33,7 +33,6 @@ doğrulanır. Kaptan son onayı verir.
 - **Hafta 2:** konu 3, 6 → ön hesapları tekrarlayan hesap sayfaları (tork, güç, piksel/menzil); diyagram denetim listesi.
 
 **Öğrenme kanıtı:** Kontrol listeleri ve hesap sayfaları → Drive (00_Yönetim). Hedef: 13.12.2026.
-Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu) ve kaptan ya da kaptan yardımcısı değerlendirir.
 
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
 FMEA ve hata ağacı · kötü gün senaryoları · test tasarımı ve istatistik · entegrasyon testi · kök neden analizi.

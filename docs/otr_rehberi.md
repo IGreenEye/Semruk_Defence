@@ -1,6 +1,6 @@
 # ÖTR Rehberi
 
-Kaynak: 05 ÖTR Yol Haritası v2, Semrük Proje Planı v4, 2026 ÖTR Şablonu (geçen yılın, referans).
+Kaynak: 05 ÖTR Yol Haritası v3, Semrük Proje Planı v4, 2026 ÖTR Şablonu (geçen yılın, referans).
 2027 şablonu yaklaşık Mart başında gelecek; gelince bu dosya güncellenir. Plan ile çelişirse **Plan geçerlidir**.
 
 **Kapsam kuralı (kaptan kararı, 21.11.2026):** ÖTR dönemine yalnızca ÖTR şablonuna veya şartname kurallarına bağlanan işler
