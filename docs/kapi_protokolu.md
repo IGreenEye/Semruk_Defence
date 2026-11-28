@@ -59,6 +59,7 @@ hesapla yapılır; fiyatlar kaynağı ve tarihiyle yazılır. Balon çapı hesap
 | İncelemedeki Teslim Notu | Departman klasörü (03_Mekanik, 04_Elektronik, 05_Yazılım, 06_Atış Modülü) | `<İP>_v<sürüm>_INCELEMEDE` |
 | ÖN SEÇİM / ONAYLI Teslim Notu | Onaylı Teslim Notları | `<İP>_v<sürüm>_ONSECIM` / `<İP>_v<sürüm>_ONAYLI` |
 | Değişiklik Talebi | Değişiklik Talepleri (DT) | `DT-<no>` |
+| Öğrenme Geri Dönüt Raporu | Departman klasörü (03_Mekanik, 04_Elektronik, 05_Yazılım, 00_Yönetim) | `OGR_<departman>_<konu no>_<baş harfler>` |
 | ICD | Arayüz (ICD) | `ICD_v<sürüm>` |
 | İP durumları, REQ, DT kaydı | Durum Tablosu v3 (Google E-Tablo) (Sheets, 00_Yönetim) – Sis günceller, kaptan onaylar | – |
 | Kararlar, varsayımlar, riskler, S&C | Semrük Ana Dosya | – |

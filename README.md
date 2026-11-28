@@ -17,7 +17,7 @@ kapı protokolü, ÖTR rehberi, gereksinimler, şablonlar ve öğrenme rehberler
 | Öğrenme rehberleri (v2.1) | Öğrenme kanıtları, CAD, rapor taslakları |
 
 Drive'daki **Ajan Talimatları** klasöründeki belgeler, öğrenme rehberleri, şablonlar, Kurulum Paketi ve ÖTR Yol Haritası bu
-depodaki dosyalardan üretilir; **ana kaynak bu depodur.** Bir kural değişirse önce burada (PR) değiştirin, sonra Drive'daki
+depodaki dosyalardan üretilir; **ana kaynak bu depodur.** Bir kural değişirse önce burada değiştirin, sonra Drive'daki
 belgeyi ve ilgili Claude Projesi'ni güncelleyin.
 
 ## Klasör yapısı
@@ -31,7 +31,7 @@ docs/
   bagimlilik_haritasi.md    ÖTR hattı (T0, Ö0–Ö9)
   gereksinimler.md          R01–R18
   teslim_raporu_rehberi.md  Örnek Teslim Notları
-sablonlar/                  teslim_notu.md, degisiklik_talebi.md
+sablonlar/                  teslim_notu.md, degisiklik_talebi.md, ogrenme_raporu.md (öğrenme geri dönüt raporu)
 ogrenme/                    10_meka, 11_avi, 12_kodi, 13_konti, 14_sis
 kaynaklar/                  (yerel, Git'e girmez) Drive'dan indirilen şartname ve şablonlar
 ```
@@ -54,9 +54,8 @@ Yusuf'un bilgisayarında kullanım örnekleri:
 İsteğe bağlı: şartname ve şablonların yerel kopyası için `kaynaklar/` klasörüne indir (Git'e girmez).
 
 ## Depoda değişiklik yapma
-`main` korumalıdır; her değişiklik dal + Pull Request ile gelir ve bir onay ister.
+Depo kaptanın GitHub hesabındadır; değişiklikler doğrudan `main` dalına gönderilir.
 ```
 git switch main; git pull
-git switch -c <konu>
-git add -A ; git commit -m "..." ; git push -u origin <konu>
+git add -A ; git commit -m "..." ; git push
 ```

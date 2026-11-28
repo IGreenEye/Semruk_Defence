@@ -39,6 +39,7 @@ Bu seçimler **ÖN SEÇİM**'dir. Takvim: A1 v0 31.01 → §3.3 07.02 → A2 v0 
 - **Hafta 3:** konu 8, 9, 16, 20; Kodi ile kamera ve işlemci ön seçimi. Ardından H4'te kavramsal blok şema.
 
 **Öğrenme kanıtı:** Her konu için 1 sayfalık çözülmüş örnek → Drive (04_Elektronik). Hedef: 13.12.2026.
+Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu) ve kaptan ya da kaptan yardımcısı değerlendirir.
 
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
 PID ve kontrol döngüsü · sinyal koşullama · EMI/EMC ayrıntısı · PCB tasarımı ve lehim · FMEA · test ekipmanı ve enerji verme prosedürü.
