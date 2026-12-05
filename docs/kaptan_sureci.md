@@ -13,11 +13,12 @@ neye bakarak karar vereceğini ve nereye yazacağını tanımlar.
 |---|---|---|---|---|
 | H1 | 07.12 – 13.12 | 1, 2, 3, 5, 11 | 1, 2, 5, 19 | 1, 3, 4, 18 (başlangıç) |
 | H2 | 14.12 – 20.12 | 4, 16 | 3, 4, 6, 7, 12, 14 | 5, 8, 18, 12 |
-| H3 | 21.12 – 27.12 | 6, 7, 17 | 8, 9, 16, 20 | 13, 14, 12, 16, 15, 19 |
+| H3 | 21.12 – 27.12 | **eğitim yok – M1 v1 yazımı** | 8, 9, 16, 20 | 13, 14, 12, 16, 15, 19 |
 | Değerlendirme | 28.12 | Dönem kapanışı, eksik konuların Ocak'a taşınması | | |
+| Ocak | 17.01.2027 | 6, 7, 17 (ayrıca 15, 20, 21) | 15 (kart tasarlanırsa) | — |
 
 Numaralar öğrenme rehberlerindeki konu numaralarıdır (`ogrenme/10_meka.md`, `11_avi.md`, `12_kodi.md`).
-Her haftanın hedef tarihi o haftanın **Pazar** günüdür.
+Her haftanın hedef tarihi o haftanın **Pazar** günüdür. Tarihler Durum Tablosu → Eğitim Eşleme, G sütununda satır satır yazılıdır.
 
 ---
 
@@ -139,13 +140,13 @@ Bu notu göndermek, dönemin yürüdüğünü gösteren tek dış işarettir. At
 
 ---
 
-## 7. Açık karar
+## 7. Verilen kararlar
 
-**Eğitim dönemi ile M1 v1 teslimi çakışıyor.** Eğitim H3 27.12'de bitiyor, Mekanik'in M1 v1 teslimi de 27.12.
-Sezen aynı hafta hem konu 6, 7, 17'yi çalışıp hem M1 v1'i yazamaz. Üç seçenek:
+**K-01 · M1 v1 çakışması (kaptan kararı, 05.12.2026).** Eğitim H3 (21–27.12) ile Mekanik'in M1 v1 teslimi (27.12)
+aynı haftaya denk geliyordu. Karar: **Mekanik H3'te eğitim yapmaz, doğrudan M1 v1'i yazar.** Konu 6, 7 ve 17
+Ocak'a (17.01.2027) taşındı; bu konular M1 v1 için zorunlu değildir, M2 v0 (24.01) öncesinde çalışılacaktır.
+ÖTR takvimi değişmedi. Aviyonik ve Yazılım ve GÖ üç haftayı tam yapar.
 
-- **(a)** Eğitim üç hafta kalır, M1 v1 ~10.01'e kayar. Diğer ÖTR tarihleri de kayar.
-- **(b)** Mekanik eğitimi iki haftaya sıkıştırılır (H3 konuları H2'ye eklenir), M1 v1 27.12'de kalır.
-- **(c)** Mekanik H3'te eğitim yerine doğrudan M1 v1 yazar; konu 6, 7, 17 Ocak'a taşınır.
-
-Karar verilip Ana Dosya'ya yazılmalı. Öneri: **(c)** — konu 6, 7 ve 17 M1 v1 için zorunlu değil, M2 v0 (24.01) öncesinde çalışılabilir.
+**K-02 · Hedef tarihler (kaptan kararı, 05.12.2026).** Eğitim Eşleme'de bütün satırlarda aynı tarih (13.12.2026)
+yazıyordu. Karar: her satırın hedef tarihi, o konunun planlandığı haftanın Pazar günüdür — H1 13.12, H2 20.12,
+H3 27.12, Ocak'a taşınanlar 17.01.2027. İş yükü değişmedi; tablo plana eşitlendi.
