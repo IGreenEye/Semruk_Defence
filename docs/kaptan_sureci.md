@@ -3,7 +3,10 @@
 **Kimin için:** Yusuf (kaptan ve proje mühendisi). Eğitim döneminde kaptanın hangi işi hangi gün yapacağını,
 neye bakarak karar vereceğini ve nereye yazacağını tanımlar.
 **Kapsam:** üç haftalık eğitim dönemi (07.12.2026 – 27.12.2026). Sonrasında ÖTR üretim hattına geçilir.
-**Temel ilke:** Kaptan öğretmen değil, **kapı bekçisidir**. Hesabı üye yapar, kararı lider verir, kaptan onaylar ve kaydeder.
+**Temel ilke:** Hesabı üye yapar, ilk kararı lider verir, **son söz kaptanındır.** Kaptan her raporu görür; onaylar ya da baştan çalışılmasını ister.
+**Liderler de öğrenci:** Sezen, Sıla ve Eren bu süreçte hem kendi konularını çalışır hem de üye raporlarına ilk kararı verir.
+Süreci henüz kaptan kadar bilmiyorlar. İlk haftalarda kontrol tamamen kaptandadır; lider kararları birer tatbikattır ve
+kaptan bunları düzeltirken gerekçesini yazar. Liderler ölçütleri tutturmaya başladıkça kaptanın müdahalesi azalır.
 
 ---
 
@@ -90,7 +93,7 @@ Her rapor için sırayla altı soru. Raporu baştan sona okuma; bu altı noktaya
 ## 3. Kaptan tuzakları — yapma listesi
 
 1. **Üyenin hesabını yapma.** Hatayı göster, çözümü bırak.
-2. **Liderin kararını ezme.** Lidere katılmıyorsan önce onunla konuş, kararı birlikte değiştirin. Sistemin ağaç yapısı liderin otoritesine dayanıyor; tek taraflı bozarsan lider işlevsizleşir.
+2. **Son söz sende, ama gerekçesiz değiştirme.** Liderler bu süreçte henüz öğreniyor; kararlarını değiştirmek senin yetkindir ve ilk haftalarda sık sık gerekecektir. Tek kural: değiştirdiğinde **nedenini lidere yaz.** Gerekçesiz değişiklik lideri öğretmez, yalnızca pasifleştirir. Amaç liderin birkaç hafta içinde senin bakacağın yerlere kendi başına bakabilmesidir.
 3. **Sözlü onay verme.** Her onay denetim sekmesine yazılır. Yazılmayan onay yoktur.
 4. **Kapsam kuralını delme.** ÖTR'ye kadar parça alımı, üretim, maket, test, ölçüm, kod geliştirme, KTR ve video hazırlığı yok. Birisi heveslenip malzeme sipariş etmek isterse durdur.
 5. **Kendi katkı verdiğin kalemi tek başına doğrulama.** Avi'ye elektrik-elektronik desteği verdiğin bir hesabı Konti olarak doğrularken yanında Sıla veya Eren bulunmalı (`docs/kapi_protokolu.md`).
