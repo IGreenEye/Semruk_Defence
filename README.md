@@ -31,7 +31,8 @@ docs/
   bagimlilik_haritasi.md    ÖTR hattı (T0, Ö0–Ö9)
   gereksinimler.md          R01–R18
   teslim_raporu_rehberi.md  Örnek Teslim Notları
-sablonlar/                  teslim_notu.md, degisiklik_talebi.md, ogrenme_raporu.md (öğrenme geri dönüt raporu; ajanlardan bağımsız)
+  kaptan_sureci.md          Eğitim döneminde kaptanın haftalık işi, denetim kontrol listesi, takvim
+sablonlar/                  teslim_notu.md, degisiklik_talebi.md, ogrenme_raporu.md (öğrenme geri dönüt raporu; ajanlardan bağımsız), haftalik_duyuru.md (departman duyuru şablonu)
 ogrenme/                    10_meka, 11_avi, 12_kodi, 13_konti, 14_sis; ogrenme_akisi.html (öğrenme denetim akış şeması)
 kaynaklar/                  (yerel, Git'e girmez) Drive'dan indirilen şartname ve şablonlar
 ```
