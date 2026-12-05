@@ -39,9 +39,9 @@ Bu değerler **ÖN SEÇİM**'dir. Takvim: M1 v1 27.12 → M2 v0 24.01 → 3B mod
 ## 2. 3 haftalık plan (Proje Planı H1–H3)
 - **Hafta 1:** konu 1, 2, 3, 5; CAD pratiği (11).
 - **Hafta 2:** konu 4, 16; atış modülü aday tablosu (katalog ve literatürden).
-- **Hafta 3:** konu 6, 7, 17; konsept eskizleri. Ardından H4'te M1 v1 Teslim Notu.
+- **Hafta 3 (21–27.12):** eğitim yok; M1 v1 yazılır (kaptan kararı K-01, 05.12.2026). Konu 6, 7, 17 Ocak'a taşındı (17.01.2027).
 
-**Öğrenme kanıtı:** Her konu için 1 sayfalık "çözülmüş örnek" → Drive (03_Mekanik). Hedef: 13.12.2026.
+**Öğrenme kanıtı:** Her konu için 1 sayfalık "çözülmüş örnek" → Drive (03_Mekanik). Hedef tarihler konu konu Durum Tablosu → Eğitim Eşleme, G sütunundadır (H1 13.12, H2 20.12, Ocak 17.01.2027).
 Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: Durum Tablosu, departmanın denetim sekmesi.
 
 ## 3. ÖTR sonrası (şimdilik kapsam dışı)
