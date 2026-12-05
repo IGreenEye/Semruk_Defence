@@ -1,0 +1,245 @@
+\documentclass[11pt,a4paper]{article}
+\newcommand{\altbilgi}{Semrük Defence · Kaptan İşletme Kılavuzu · v2 (ClickUp düzeni)}
+\input{onsoz}
+
+\begin{document}
+
+{\raggedright
+{\Large\bfseries\color{ana} Semrük Defence · Çelikkubbe 2027}\\[2pt]
+{\huge\bfseries Kaptan İşletme Kılavuzu}\\[4pt]
+{\color{gri} ClickUp düzeni · v2 · 05.12.2026 · Yusuf Köse, takım kaptanı ve proje mühendisi}\par}
+
+\vspace{6pt}
+\kutu{\textbf{Bu belge ne için?} Eğitim döneminde kaptanın hangi işi hangi gün yapacağını, neye bakarak karar vereceğini ve hangi bilginin nerede durduğunu tanımlar. Önceki sürüm takibi Google E-Tablo üzerinden anlatıyordu; takip ClickUp'a taşındığı için bu sürüm onun yerine geçer.}
+
+\vspace{4pt}
+\textbf{Temel ilke:} Hesabı üye yapar, ilk kararı lider verir, \textbf{son söz kaptanındır.} Kaptan her raporu görür; onaylar ya da baştan çalışılmasını ister.
+
+\textbf{Liderler de öğrenci:} Sezen Ezgi Eroğlu (Mekanik), Sıla Doğan (Aviyonik) ve Eren Aras (Yazılım ve GÖ) bu süreçte hem kendi konularını çalışır hem de üye raporlarına ilk kararı verir. Süreci henüz kaptan kadar bilmiyorlar. İlk haftalarda kontrol tamamen kaptandadır; lider kararları birer tatbikattır ve kaptan bunları düzeltirken gerekçesini yazar. Liderler ölçütleri tutturmaya başladıkça kaptanın müdahalesi azalır.
+
+%------------------------------------------------------------------
+\section{1 · Üç yer, üç iş}
+
+Tek kural: \textbf{bir bilgi tek yerde yaşar.} Aynı şeyi iki yerde tutarsan ikisi de güvenilmez olur.
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{2.6cm} X@{}}
+\toprule
+\textbf{Yer} & \textbf{İşi} & \textbf{İçinde ne var} \\
+\midrule
+\textbf{ClickUp} & Takip & Kim ne yapıyor, hangi aşamada, onaylandı mı. Görevler, durumlar, teslimler, kararların gerekçesi. Günlük yönetim buradan yürür. \\
+\textbf{Google Drive} & Belgeler & Yazılan ve okunan her şey: şartname, ÖTR şablonu, parkur çizimi, öğrenme rehberleri, rapor şablonu, Ana Dosya, Proje Planı, doldurulmuş raporlar. \\
+\textbf{Depo (GitHub)} & Kurallar & Ajan tanımları, şablonların aslı, süreç belgeleri. Değişiklik önce burada yapılır, sonra Drive kopyası güncellenir. \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+Üyenin hayatı basit: \textbf{görevi ClickUp'ta açar, raporu Drive şablonundan doldurur, çıktıyı ClickUp görevine ekler.}
+
+%------------------------------------------------------------------
+\section{2 · ClickUp yapısı ve durumlar}
+
+\textbf{Alan:} Semrük Defence – Çelikkubbe 2027 \ \textrightarrow\ \textbf{Klasör:} Eğitim Dönemi \ \textrightarrow\ üç liste: Mekanik, Aviyonik, Yazılım ve Görüntü İşleme.
+
+Her \textbf{görev = bir kişi × bir konu}. Görev adı konu numarasını taşır (\texttt{Meka-01}, \texttt{Avi-05}, \texttt{Kodi-18}). Hangi haftanın işi olduğu etiketten okunur (\texttt{h1 · 13.12}, \texttt{h2 · 20.12}, \texttt{h3 · 27.12}, \texttt{ocak · 17.01}).
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.4cm} X >{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+\textbf{Durum} & \textbf{Anlamı ve kim taşır} & \textbf{Görev kime geçer} \\
+\midrule
+Açık & Görev oluşturuldu, henüz başlanmadı. & Üye \\
+Çalışmada & Üye konuyu çalışıyor. Üye taşır. & Üye \\
+Lider incelemesinde & Rapor göreve eklendi. Üye taşır. & Departman lideri \\
+Kaptan onayında & Lider raporu yeterli buldu. Lider taşır. & Kaptan \\
+Tekrar & Yetersiz, baştan çalışılacak. Lider ya da kaptan taşır; sürüm bir artar. & Üye \\
+Onaylandı & Kaptan onayladı. İş biter. & — \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\textbf{Gerekçe kuralı:} Her \textbf{Tekrar} ve her \textbf{Onaylandı} kararının gerekçesi görev yorumuna yazılır. Gerekçesiz karar lideri de üyeyi de öğretmez.
+
+%------------------------------------------------------------------
+\section{3 · Haftalık döngü}
+
+Her hafta aynı beş adım. Toplam kaptan yükü haftada yaklaşık \textbf{3--4 saat}.
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{4.2cm} c X@{}}
+\toprule
+\textbf{Gün} & \textbf{Adım} & \textbf{Süre} & \textbf{Çıktı} \\
+\midrule
+Pazartesi & Haftayı aç & 30 dk & Görevler açık, föy ekli, dağıtım istendi \\
+Salı & Dağılımı ata & 15 dk & Her görevin bir sorumlusu var \\
+Çar.--Per. & Soruları topla & 10 dk/gün & Soru \& Cevap listesi güncel \\
+Cuma & Teslim kapanışı & 15 dk & Liderler kararını girdi \\
+Cmt.--Paz. & Kaptan denetimi & 2--3 saat & Onaylar yazıldı, hafta kapandı \\
+\bottomrule
+\end{tabularx}
+
+\subsection*{Pazartesi · Haftayı aç}
+\begin{itemize}
+\item O haftanın görevlerini üç listede oluştur (ya da hazırsa aç), bitiş tarihini o haftanın \textbf{Cuma}'sı yap, hafta etiketini ekle.
+\item Her listenin başındaki \emph{duyuru görevine} haftanın çalışma föyünü ekle ve duyuru metnini güncelle. Ayrıca mail atmaya gerek yok; üye listeyi açınca ilk bunu görür.
+\item Liderlerden \textbf{konu dağılımını} iste: hangi üye hangi konuyu alıyor. Liderlerin kendileri de en az bir konu alır.
+\item \textbf{İlk haftalarda kişi başı bir konu ver.} Rapor sayısı = kişi × konu; herkese her konuyu verirsen denetim yükü seni boğar. Hacmi liderler ölçütleri tutturmaya başlayınca artır.
+\end{itemize}
+
+\subsection*{Salı · Dağılımı ata}
+\begin{itemize}
+\item Gelen dağılıma göre her görevi sorumlusuna ata. Bir konuyu iki kişi alacaksa görevi çoğalt.
+\item Dağılım Salı akşamına kadar gelmediyse lideri ara. \textbf{Dağılım gelmeden hafta başlamış sayılmaz.}
+\end{itemize}
+
+\subsection*{Çarşamba--Perşembe · Soruları topla}
+\begin{itemize}
+\item \textbf{Teknik soru} (konuyu anlamamak) \textrightarrow\ departman liderine yönlendir, sen cevaplama.
+\item \textbf{Şartname veya kural sorusu} \textrightarrow\ Ana Dosya'daki Soru \& Cevap listesine ekle; yarışma organizasyonuna sorulacakları işaretle.
+\item Bu iki gün müdahale etmeyeceğin günlerdir. Üye çalışırken üstüne gitme.
+\end{itemize}
+
+\subsection*{Cuma · Teslim kapanışı}
+\begin{itemize}
+\item Üye raporu göreve ekler ve durumu \emph{Lider incelemesinde} yapar.
+\item Lider okur, gerekçesini yoruma yazar, durumu \emph{Kaptan onayında} ya da \emph{Tekrar} yapar.
+\item Cuma akşamı listeye bak: hâlâ \emph{Çalışmada} ya da \emph{Lider incelemesinde} kalan var mı? Varsa ilgili kişiyi uyar.
+\end{itemize}
+
+\subsection*{Cumartesi--Pazar · Kaptan denetimi}
+\begin{itemize}
+\item Durumu \emph{Kaptan onayında} olan görevleri sırayla aç; bölüm 4'teki altı soruyu uygula.
+\item \emph{Onaylandı} ya da \emph{Tekrar} yap, gerekçeni yoruma yaz.
+\item \textbf{Lider raporlarında} lider kararı yoktur; kararı doğrudan sen verirsin.
+\item \emph{Tekrar} verdiğin görev üyeye geri döner, sürüm bir artar. Yeni görev açma, aynı görev devam eder — geçmiş görevde kalsın.
+\item Pazar akşamı \textbf{hafta kapanış notunu} takıma gönder (bölüm 6).
+\end{itemize}
+
+%------------------------------------------------------------------
+\section{4 · Kaptan denetim kontrol listesi}
+
+Raporu baştan sona okuma. Bu altı noktaya bak; rapor başına 10--15 dakika yeter.
+
+\begin{tabularx}{\linewidth}{@{}c X >{\raggedright\arraybackslash}p{3.1cm}@{}}
+\toprule
+\textbf{\#} & \textbf{Soru} & \textbf{Nereye bakılır} \\
+\midrule
+1 & \textbf{Kanıt gerçek mi?} Hesap tablosu, çizim ya da diyagram var mı, yoksa yalnızca anlatım mı? & Rapor bölüm 3 \\
+2 & \textbf{Sayıların birimi ve kaynağı var mı?} Bilinmeyenler VARSAYIM diye işaretlenmiş mi? & Rapor bölüm 3 tablosu \\
+3 & \textbf{Ölçüt karşılanmış mı?} Görev açıklamasındaki ölçüt cümlesi gerçekten yapılmış mı? & Görev açıklaması \\
+4 & \textbf{Uygulama somut mu?} ``ÖTR'de şu tabloyu/şemayı yapabilirim'' diyebiliyor mu? & Rapor bölüm 4 \\
+5 & \textbf{Kaynaklar şartname biçiminde mi?} & Rapor bölüm 5 \\
+6 & \textbf{Yardım dürüstçe yazılmış mı?} Hesabı kendisi mi yaptı? & Rapor bölüm 6 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\textbf{Karar kuralı}
+\begin{itemize}
+\item \textbf{1 veya 3 eksikse \textrightarrow\ Tekrar.} Bunlar sürecin özüdür, taviz yok.
+\item \textbf{2, 4, 5 veya 6 eksikse \textrightarrow\ Onaylandı} + yorumda düzeltme isteği. Rapor baştan yazılmaz, bir sonrakinde düzeltilir.
+\item \textbf{Hesapta hata gördüysen sonucu sen düzeltme.} Hatanın yerini göster, üye düzeltsin. Rakamı sen yazarsan öğrenme olmaz ve final mülakatında soruyu üye cevaplayamaz.
+\end{itemize}
+
+%------------------------------------------------------------------
+\section{5 · Aviyonik'e yardım ettiğin işler}
+
+Elektrik-elektronik mühendisi olduğun için Aviyonik çalışmalarına teknik destek vereceksin. Bu faydalı ama iki riski var; ikisi de yönetilebilir.
+
+\textbf{Risk 1 — Öğrenme yerine ikame.} Hesabı sen yaparsan Aviyonik'i final mülakatında savunacak kişi sen olursun; oysa jüri üyeye sorar.
+\begin{itemize}
+\item Yöntemi göster, formülü birlikte kur, \textbf{sayıyı üye koysun.}
+\item Üyenin kendi denemesini görmeden çözümü anlatma.
+\end{itemize}
+
+\textbf{Risk 2 — Kendi işini kendin onaylaman.} Katkı verdiğin bir hesabı sonra kaptan olarak onaylıyorsan, o onay bağımsız değildir.
+\begin{itemize}
+\item Yardım ettiğin her kalemi \textbf{görev yorumuna yaz:} hangi adımda, ne kadar. Üye de raporun 6. bölümüne yazar.
+\item Bu görevlerde \textbf{Sıla'nın kararı kayıtta asıl bağımsız incelemedir.} Onun değerlendirmesini atlama, acele ettirme.
+\item ÖTR hesaplarında Konti olarak doğrulama yaparken kural değişmedi: \textbf{katkı verdiğin kalemi tek başına doğrulama}, yanında Sıla ya da Eren olacak (Kapı Protokolü).
+\end{itemize}
+
+\textbf{Risk 3 — Departman sınırını aşmak.} Aviyonik'in kararını Sıla verir, sen yardım edersin. Motor, sürücü ya da kart seçiminde son sözü Sıla söyler; sen gerekçeyi sorgularsın, yerine geçmezsin.
+
+%------------------------------------------------------------------
+\section{6 · Hafta kapanış notu}
+
+Pazar akşamı, takımın tamamına. Dört satır yeter:
+
+\kutu{\texttt{<n>. hafta kapandı.}\\
+\texttt{Onaylanan konu sayısı: Mekanik x, Aviyonik y, Yazılım ve GÖ z.}\\
+\texttt{Tekrar edilecek: <kişi – konu> (gerekçe tek cümle).}\\
+\texttt{Gelecek hafta: <departman başına konu numaraları>. Görevler Pazartesi açılacak.}}
+
+Bu not, dönemin yürüdüğünü gösteren tek dış işarettir. Atlanmaz.
+
+%------------------------------------------------------------------
+\section{7 · Drive'daki dosyalar: hangisi ne zaman açılır}
+
+\textbf{Haftalık rutinde Drive'da doldurman gereken hiçbir dosya yok.} Haftalık iş tamamen ClickUp'ta yürür. Drive dosyaları ya kaynak ya da olay çıktıkça açılan kayıtlardır.
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.4cm} X >{\raggedright\arraybackslash}p{2.9cm}@{}}
+\toprule
+\textbf{Dosya} & \textbf{Ne işe yarar / ne zaman açılır} & \textbf{Durum} \\
+\midrule
+Durum Tablosu v3 — \emph{Denetim} sekmeleri (3 adet) & Üye--konu--karar kaydı & \textbf{ClickUp'a taşındı. Arşiv, artık doldurulmaz} \\
+Durum Tablosu v3 — \emph{Eğitim Eşleme} & Konu listesi, hedef tarih, ilerleme & \textbf{ClickUp'a taşındı} (görev + etiket). Arşiv \\
+Durum Tablosu v3 — İP durumları & ÖTR iş paketlerinin durumu & Drive'da kalır; ÖTR hattı ClickUp'a geçince taşınacak \\
+Semrük Ana Dosya & Kararlar, varsayımlar, riskler, Soru \& Cevap & \textbf{Olay çıktıkça açılır.} Drive'da kalır \\
+Semrük Proje Planı & Tarihler ve sayfa bütçesi & Tarih değişince açılır \\
+15 Öğrenme Geri Dönüt Raporu Şablonu & Üye her konu için kopyalar, doldurur & Drive'da kalır; çıktı ClickUp görevine eklenir \\
+16 Öğrenme Denetim Akışı & Akışı anlatan şema & ClickUp durumları yerine geçti; referans \\
+Öğrenme rehberleri 10, 11, 12 & Konu listesi ve ölçütler & Hafta planlarken açılır \\
+13 Konti, 14 Sis rehberleri & ÖTR dönemi & Eğitim döneminde kullanılmaz \\
+Şartname, ÖTR şablonu, parkur çizimi & Birincil kaynak & Hep Drive'da \\
+Çalışma föyleri (PDF) & Haftalık çalışma içeriği & Hem Drive klasöründe hem ClickUp görevinde ekli \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\uyari{\textbf{Arşiv kuralı:} Durum Tablosu'ndaki denetim ve eşleme sekmeleri artık doldurulmayacak. İkisini birden canlı tutmak, ikisini de güvenilmez yapar. Sekmelerin başlığına ``ARŞİV — takip ClickUp'ta'' notu düşülmeli.}
+
+%------------------------------------------------------------------
+\section{8 · Kaptan tuzakları}
+
+\begin{enumerate}
+\item \textbf{Üyenin hesabını yapma.} Hatayı göster, çözümü bırak.
+\item \textbf{Son söz sende, ama gerekçesiz değiştirme.} Lider kararını değiştirmek yetkindir ve ilk haftalarda sık gerekecek; her seferinde nedenini yaz. Gerekçesiz değişiklik lideri öğretmez, pasifleştirir.
+\item \textbf{Sözlü onay verme.} Her karar ClickUp'ta durum ve yorum olarak kayda geçer. Yazılmayan onay yoktur.
+\item \textbf{Kapsam kuralını delme.} ÖTR'ye kadar parça alımı, üretim, maket, test, ölçüm, kod geliştirme, KTR ve video hazırlığı yok. Malzeme siparişi isteyeni durdur.
+\item \textbf{Katkı verdiğin kalemi tek başına doğrulama} (bölüm 5).
+\item \textbf{Tarihi tek yerde değiştirme.} Bir tarih kayarsa hem ClickUp görev tarihleri hem Proje Planı güncellenir.
+\item \textbf{Eksik konuyu sessizce atlama.} Yetişmeyen konu Ocak'a taşınır ve karar Ana Dosya'ya yazılır.
+\item \textbf{İki sistemi birden yürütme.} Takip ClickUp'ta; E-Tablo'ya dönme.
+\end{enumerate}
+
+%------------------------------------------------------------------
+\section{9 · ClickUp'ta nasıl yapılır}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.4cm} X@{}}
+\toprule
+\textbf{İş} & \textbf{Nasıl} \\
+\midrule
+Görevi birine atmak & Görevi aç \textrightarrow\ \emph{Assignee} alanına tıkla \textrightarrow\ kişiyi seç. Listede toplu atama için görevleri seçip sağ tık. \\
+Durum değiştirmek & Görevin sol üstündeki durum rozetine tıkla, yeni durumu seç. \\
+Gerekçe yazmak & Görevin altındaki yorum kutusu. Birini uyarmak için \texttt{@} ile adını yaz. \\
+Rapor eklemek & Görev içinde \emph{Attachments} \textrightarrow\ dosya sürükle, ya da Drive bağlantısını yoruma yapıştır. \\
+Kaptan kuyruğunu görmek & Klasör görünümünde durum filtresi: \emph{Kaptan onayında}. Bu filtreyi kaydet, adını ``Kaptan kuyruğu'' koy. Hafta sonu tek ekran. \\
+Kendi işlerini görmek & Sol menü \textrightarrow\ \emph{Home} ya da \emph{My Work}: sana atanmış her şey. \\
+Haftaya göre süzmek & Etiket filtresi: \texttt{h1 · 13.12} vb. \\
+Gecikeni görmek & Bitiş tarihi geçmiş ve durumu \emph{Onaylandı} olmayanlar. \\
+\bottomrule
+\end{tabularx}
+
+%------------------------------------------------------------------
+\section{10 · Bekleyen kurulum işleri}
+
+\begin{enumerate}
+\item \textbf{Üyeleri davet et:} Sıla Doğan, Sezen Ezgi Eroğlu, Oğuzhan Şamil Avan ve kalan üç kişi. (ClickUp \textrightarrow\ Ayarlar \textrightarrow\ People \textrightarrow\ Invite.)
+\item \textbf{Otomasyonlar} kurulacak: durum \emph{Lider incelemesinde} olunca görev departman liderine, \emph{Kaptan onayında} olunca kaptana atansın. Liderler workspace'e girmeden kurulamaz.
+\item \textbf{Konu dağılımı} alınınca 13 görev sorumlularına atanacak.
+\item \textbf{Durum Tablosu} sekmelerine arşiv notu düşülecek.
+\item \textbf{ÖTR hattı} (Ö0--Ö9, gereksinimler R01--R18, kararlar, riskler, Soru \& Cevap) ÖTR yazımına gelindiğinde ClickUp'a eklenecek. Şimdilik Drive'da.
+\end{enumerate}
+
+\vspace{6pt}
+{\color{gri}\small Ana kaynak: depo, \texttt{docs/kaptan\_sureci.md}. Bu PDF okumak içindir; değişiklik depoda yapılır.}
+
+\end{document}
