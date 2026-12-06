@@ -39,25 +39,29 @@ Görev = bir kişi × bir konu. Ad konu numarasını taşır (`Meka-01`, `Avi-05
 
 **Gerekçe kuralı:** Her Tekrar ve her Onaylandı kararının gerekçesi görev yorumuna yazılır.
 
-## 3. Haftalık döngü
+## 3. Haftalık döngü: Cumartesi seansı
 
-| Gün | Adım | Süre | Çıktı |
-|---|---|---|---|
-| Pazartesi | Haftayı aç | 30 dk | Görevler açık, föy ekli, dağıtım istendi |
-| Salı | Dağılımı ata | 15 dk | Her görevin sorumlusu var |
-| Çar.–Per. | Soruları topla | 10 dk/gün | Soru & Cevap güncel |
-| Cuma | Teslim kapanışı | 15 dk | Liderler kararını girdi |
-| Cmt.–Paz. | Kaptan denetimi | 2–3 saat | Onaylar yazıldı, hafta kapandı |
+Çalışma kaptanın bizzat gözetiminde ortak seansta yürür (K-05). Dağıtılmış bireysel ödev düzeni kaldırıldı.
 
-**Pazartesi:** haftanın görevlerini oluştur, bitiş o haftanın Cuma'sı, hafta etiketi ekli. Duyuru görevine föyü ekle. Liderlerden konu dağılımını iste; liderler de en az bir konu alır. **İlk haftalarda kişi başı bir konu** — rapor sayısı kişi × konudur.
+| Dönem | Düzen | Süre |
+|---|---|---|
+| Finallere kadar | Her Cumartesi | 10:00-16:00 (6 saat) |
+| Yarıyıl tatili (25.01-14.02) | Seanslar sürer | kaptan belirler |
+| Bahar dönemi (16.02 sonrası) | Cumartesi *ve* Pazar | 10:00-17:00 (haftada 14 saat) |
 
-**Salı:** görevleri sorumlularına ata. Bir konuyu iki kişi alacaksa görevi çoğalt. Dağılım gelmeden hafta başlamış sayılmaz.
+**Seans takvimi:** 12.12 kurulum - **19.12 H1** - **26.12 H2** - 02.01, 09.01, 16.01 yok (final hazırlığı, finaller) - 23.01 serbest - **30.01 H3** - 06.02 ve 13.02 tatil seansları.
 
-**Çarşamba–Perşembe:** teknik soru lidere, şartname sorusu Ana Dosya'daki Soru & Cevap'a. Üye çalışırken üstüne gitme.
+**Perşembe akşamı (20 dk):** görevleri üç listede aç, bitiş tarihi **seans günü**, hafta etiketi ekli. Duyuru görevine föyü ekle. Liderlerden konu dağılımını iste; seansa dağılım belli gelsin. **İlk haftalarda kişi başı bir konu** - rapor sayısı kişi x konudur.
 
-**Cuma:** üye raporu ekler, durumu Lider incelemesinde yapar. Lider gerekçesini yazar, Kaptan onayında ya da Tekrar yapar. Akşam listeye bak, takılan var mı.
+**Cumartesi 10:00-16:00:**
+- 10:00-10:20 açılış: haftanın konuları, teslim ölçütü, devredenler.
+- 10:20-12:30 çalışma: herkes kendi konusunda, kaptan dolaşır. Aviyonik'te kaptan da çalışır ama hesabı üye yapar (bölüm 5).
+- 13:30-15:30 çalışma ve yazım: raporlar bu dilimde yazılır. "Evde yazarım" kabul edilmez.
+- 15:30-16:00 kapanış: raporlar göreve eklenir, lider kararını girer, kaptan onaylar, gelecek haftanın konuları atanır.
 
-**Hafta sonu:** Kaptan onayında olanları sırayla aç, bölüm 4'ü uygula, karar + gerekçe yaz. Lider raporlarında kararı doğrudan sen verirsin. Tekrar verdiğinde yeni görev açma; aynı görev devam eder, sürüm +1. Pazar akşamı kapanış notunu gönder.
+**Pazar-Cuma:** seansta bitmeyen iş bireysel sürer; takılınan nokta görev yorumuna yazılır. Teknik soru lidere, şartname sorusu Ana Dosya'daki Soru & Cevap'a. Hafta içi üyelerin üstüne gidilmez.
+
+**Aynı odada olmak kaydın yerine geçmez.** İnceleme yüz yüze yapılsa da ClickUp'taki durum değişikliği ve gerekçe yorumu yazılır; ÖTR yazılırken "bu sayı nereden geldi" sorusunun cevabı oradadır. Lider raporlarında kararı doğrudan kaptan verir. Tekrar verilen görevde yeni görev açılmaz; aynı görev devam eder, sürüm +1.
 
 ## 4. Kaptan denetim kontrol listesi
 
@@ -88,7 +92,7 @@ Yusuf elektrik-elektronik mühendisi olarak Aviyonik'e teknik destek verir. Üç
 <n>. hafta kapandı.
 Onaylanan konu sayısı: Mekanik x, Aviyonik y, Yazılım ve GÖ z.
 Tekrar edilecek: <kişi – konu> (gerekçe tek cümle).
-Gelecek hafta: <departman başına konu numaraları>. Görevler Pazartesi açılacak.
+Gelecek seans: <tarih>, 10:00-16:00. Konular: <departman başına konu numaraları>. Görevler Perşembe açılacak.
 ```
 
 ## 7. Drive dosyaları: hangisi ne zaman açılır
@@ -143,7 +147,7 @@ Gelecek hafta: <departman başına konu numaraları>. Görevler Pazartesi açıl
 
 **K-03 · Takip ClickUp'a taşındı (05.12.2026).** Eğitim takibi ClickUp'ta yürür. Durum Tablosu'ndaki denetim ve eşleme sekmeleri arşivdir. ÖTR hattı ÖTR yazımına gelindiğinde taşınacak.
 
-**K-04 · Takvim sınav programına göre kaydırıldı (06.12.2026).** EED 2026–2027 güz sınav programı plana işlendi. Sınav haftalarında çalışma yoktur: 2. ara sınav ve lab sınavı 07–11.12, finaller 04–15.01, bütünleme 18–22.01; ayrıca 28.12–03.01 final hazırlığına bırakıldı. Yeni düzen: **H1 14–20.12, H2 21–27.12, H3 25–31.01.2027.** Mekanik M1 v1'i H2'de yazar, konu 4 ve 16 aynı hafta yürür; **M1 v1 kapısı 27.12 → 03.01.2027.** Mekanik'in 6, 7, 17. konuları 17.01 yerine H3'e alındı. Sonraki kilometre taşları bir–iki hafta kaydı; telafi yarıyıl tatiline (25.01–14.02) yaslanıyor. Dış tarihler değişmedi: son başvuru 28.02.2027, ÖTR yükleme 17.03.2027. **Tampon tükendi; bundan sonraki gecikme emilemez.**
+**K-04 · Takvim sınav programına göre kaydırıldı (06.12.2026).** EED 2026–2027 güz sınav programı plana işlendi. Sınav haftalarında çalışma yoktur: 2. ara sınav ve lab sınavı 07–11.12, finaller 04–15.01, bütünleme 18–22.01; ayrıca 28.12–03.01 final hazırlığına bırakıldı. Yeni düzen: **H1 14–20.12, H2 21–27.12, H3 25–31.01.2027.** Mekanik M1 v1'i H2'de yazar, konu 4 ve 16 aynı hafta yürür; **M1 v1 kapısı 27.12 → 03.01.2027.** Mekanik'in 6, 7, 17. konuları 17.01 yerine H3'e alındı. Sonraki kilometre taşları bir–iki hafta kaydı; telafi yarıyıl tatiline (25.01–14.02) yaslanıyor. Dış tarihler değişmedi: son başvuru 28.02.2027, ÖTR yükleme 17.03.2027. Tampon dar: Ö7 ile son başvuru aynı güne denk geliyor. K-05'teki ortak seans düzeni (bahar döneminde haftada 14 saat) bu darlığı taşınabilir kılıyor; dayanak 21-22.02 ile 28.02-01.03 hafta sonları ve yarıyıl tatilidir.
 
 ## 11. Bekleyen kurulum işleri
 
@@ -152,3 +156,5 @@ Gelecek hafta: <departman başına konu numaraları>. Görevler Pazartesi açıl
 3. Konu dağılımı gelince 13 görev sorumlularına atanacak.
 4. Durum Tablosu sekmelerine arşiv notu düşülecek.
 5. ÖTR hattı (Ö0–Ö9, R01–R18, kararlar, riskler, Soru & Cevap) ikinci fazda ClickUp'a eklenecek.
+
+**K-05 · Çalışma ortak seansa taşındı (06.12.2026).** Eğitim, dağıtılmış bireysel ödev yerine takım kaptanının bizzat gözetimindeki ortak seanslarda yürür. Finallere kadar **her Cumartesi 10:00-16:00**; yarıyıl tatilinde seanslar sürer (toplantı ve ödevler ClickUp'ta); bahar döneminde **Cumartesi ve Pazar 10:00-17:00**, haftada 14 saat. Teslim günü Cuma değil seans günüdür; inceleme ve onay seansın son yarım saatinde yüz yüze yapılır, ama ClickUp kaydı yine tutulur. 1. hafta seansı **19.12.2026**.
