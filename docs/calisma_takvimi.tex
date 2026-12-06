@@ -1,0 +1,151 @@
+\documentclass[11pt,a4paper]{article}
+\newcommand{\altbilgi}{Semrük Defence · Eğitim Dönemi Çalışma Takvimi · 06.12.2026}
+\input{onsoz}
+
+\begin{document}
+
+{\raggedright
+{\Large\bfseries\color{ana} Semrük Defence · Çelikkubbe 2027}\\[2pt]
+{\huge\bfseries Eğitim Dönemi Çalışma Takvimi}\\[4pt]
+{\color{gri} Statik kayıt · 06.12.2026 · Hazırlayan: Yusuf Köse, takım kaptanı}\par}
+
+\vspace{6pt}
+\kutu{\textbf{Bu belge ne için?} Eğitim döneminin tamamının dondurulmuş kaydıdır: hangi departman hangi hafta hangi konuyu çalışacak, ne teslim edecek, kimden ne bekleyecek. Günlük takip ClickUp'ta yürür ve değişir; bu belge plana ne söz verildiğini gösterir. Takvim değişirse sürüm numarası artar ve karar Ana Dosya'ya yazılır.}
+
+%------------------------------------------------------------------
+\section{1 · Dönem haritası}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{2.5cm} X >{\raggedright\arraybackslash}p{2.1cm}@{}}
+\toprule
+\textbf{Hafta} & \textbf{Tarih} & \textbf{Ne olur} & \textbf{Teslim} \\
+\midrule
+H1 & 07--13.12.2026 & Üç departman da eğitim & Cuma 11.12 \\
+H2 & 14--20.12.2026 & Üç departman da eğitim & Cuma 18.12 \\
+H3 & 21--27.12.2026 & Avi ve Kodi eğitim; \textbf{Mekanik M1 v1 yazar} & Cuma 25.12 \\
+-- & 28.12.2026 & Dönem değerlendirmesi, H4 planı & -- \\
+Ocak & \ldots 17.01.2027 & Mekanik'in taşınan üç konusu & 17.01.2027 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+Her haftanın ritmi aynı: \textbf{Pazartesi} görevler açılır ve föy yayımlanır, \textbf{Salı} konu dağılımı atanır, \textbf{Çarşamba--Perşembe} sorular toplanır, \textbf{Cuma} rapor teslim edilir ve lider karar verir, \textbf{Cumartesi--Pazar} kaptan denetler ve hafta kapanır.
+
+%------------------------------------------------------------------
+\section{2 · Konu dağılımı hangi ölçüte göre yapıldı}
+
+Haftalık dağılım uydurulmadı; her departmanın öğrenme rehberindeki (v2.1) üç haftalık plandan geldi. O planın kurduğu beş ölçüt şu:
+
+\begin{enumerate}
+\item \textbf{ÖTR puanı ağır olan önce.} Yazılım listesinde konu 18 (davranış diyagramları) başa alınmış, çünkü ÖTR'nin en ağır bölümü Ö4 Yöntem'dir (25 puan) ve o bölüm diyagramlarla yazılır.
+\item \textbf{Bağımlılık sırası: üreten önce çalışır.} Mekanik'in 1, 2 ve 3. konuları (kütle, atalet, statik tork) H1'de, çünkü çıkan sayılar Aviyonik'in tork zincirine girdi. Aviyonik aynı hafta kendi hesabını bağımsız yapar; iki sonuç \%10'dan fazla ayrılırsa neden birlikte aranır.
+\item \textbf{Beceri konuları erken başlar.} CAD (Meka 11), blok şema (Avi 19) ve diyagram (Kodi 18) H1'de açılır. Bunlar okunarak değil tekrar ederek öğrenilir; üç haftaya yayılmaları gerekir. Bu yüzden H1'de yalnızca ``başlangıç'' ölçütü aranır, asıl ölçüt ilerleyen haftalarda.
+\item \textbf{Seçim konuları sonraya.} Aviyonik'in kontrolcü, haberleşme, kamera ve tedarik konuları (8, 9, 16, 20) H3'te, çünkü önce güç bütçesi ve tork tablosunun oturması lazım. Girdisi olmayan seçim, gerekçesiz seçimdir.
+\item \textbf{Hafta yükü 4--6 konu.} Konu başına yaklaşık 4--6 saat; haftada 20--25 saatlik ders dışı yük. Bunun üstü teslim kalitesini düşürür.
+\end{enumerate}
+
+İki kaptan kararı bu plana sonradan işlendi: \textbf{K-01} (05.12.2026) Mekanik'in H3'ünü M1 v1 yazımına ayırdı ve üç konuyu Ocak'a taşıdı; \textbf{K-02} her konunun hedef tarihini, planlandığı haftanın Pazar günü olarak sabitledi.
+
+%------------------------------------------------------------------
+\section{3 · Mekanik · Sezen Ezgi Eroğlu}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.1cm} X >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+\textbf{Hafta} & \textbf{Konular} & \textbf{Teslim} & \textbf{Hedef} \\
+\midrule
+H1 & \textbf{1} Statik ve moment dengesi, serbest cisim diyagramı · \textbf{2} Kütle merkezi ve atalet momenti · \textbf{3} Dönel dinamik: tork, açısal ivme · \textbf{5} Parkur geometrisinden açı hesabı · \textbf{11} CAD ile parametrik modelleme & 5 rapor \newline 11.12 Cuma & 13.12.2026 \\
+H2 & \textbf{4} Pan-tilt mekanizma tipleri ve kinematiği · \textbf{16} Patlayıcısız balon patlatma yöntemleri ve güvenlik & 2 rapor + atış modülü aday tablosu \newline 18.12 Cuma & 20.12.2026 \\
+H3 & \textbf{Eğitim yok.} M1 v1 yazılır (K-01). & M1 v1 Teslim Notu \newline 25.12 Cuma & 27.12.2026 \\
+Ocak & \textbf{6} Güç aktarımı: redüktör, boşluk · \textbf{7} Malzeme mukavemeti temelleri · \textbf{17} Mekanik güvenlik kuralları & 3 rapor & 17.01.2027 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{3pt}
+ÖTR bağı: \S3.2 Mekanik (Ö1, 10 puan). Ocak'a taşınan üç konu M2 v0 öncesinde tamamlanır.
+
+%------------------------------------------------------------------
+\section{4 · Aviyonik · Sıla Doğan}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.1cm} X >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+\textbf{Hafta} & \textbf{Konular} & \textbf{Teslim} & \textbf{Hedef} \\
+\midrule
+H1 & \textbf{1} Motor tipleri ve tork-hız eğrisi · \textbf{2} Mekanikten motora tork zinciri · \textbf{5} Güç dağıtımı, regülasyon ve koruma · \textbf{19} Kablo bazlı blok şema çizimi (başlangıç) & 4 rapor \newline 11.12 Cuma & 13.12.2026 \\
+H2 & \textbf{3} Motor sürücüleri · \textbf{4} Enkoder ve konum geri bildirimi · \textbf{6} Hata-güvenli acil durdurma · \textbf{7} Donanımsal limit ve yasak alan · \textbf{12} Ateşleme elektroniği · \textbf{14} Kablolama ve izolasyon & 6 rapor; e-stop zinciri ve güç hattı şemaya işlenir \newline 18.12 Cuma & 20.12.2026 \\
+H3 & \textbf{8} Kontrolcü seçimi (MCU / gömülü bilgisayar) · \textbf{9} Haberleşme arayüzleri · \textbf{16} Kamera donanımı · \textbf{20} Tedarik araştırması & 4 rapor; Kodi ile kamera ve işlemci ön seçimi \newline 25.12 Cuma & 27.12.2026 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{3pt}
+ÖTR bağı: \S3.1 blok şema (5 puan) + \S3.3 donanım (20 puan). Konu 15 (KiCad şematiği) yalnızca kendi kart tasarlanmasına karar verilirse açılır; bu karar henüz verilmedi.
+
+%------------------------------------------------------------------
+\section{5 · Yazılım ve Görüntü İşleme · Eren Aras}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.1cm} X >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+\textbf{Hafta} & \textbf{Konular} & \textbf{Teslim} & \textbf{Hedef} \\
+\midrule
+H1 & \textbf{1} Renk uzayları (HSV) ve renk tabanlı tespit · \textbf{3} Kamera geometrisi (pinhole, FOV) · \textbf{4} Mesafe tahmini ve hata analizi · \textbf{18} Davranış diyagramları (başlangıç) & 4 rapor \newline 11.12 Cuma & 13.12.2026 \\
+H2 & \textbf{5} Hazır tespit/sınıflandırma modelleri · \textbf{8} Takip yöntemleri (Kalman, SORT) · \textbf{18} ve \textbf{12} Aşama-1 aktivite ve sekans diyagramı taslağı & 4 rapor \newline 18.12 Cuma & 20.12.2026 \\
+H3 & \textbf{13} Güvenli yazılım (watchdog, güvenli duruş) · \textbf{14} Kullanıcı arayüzü · \textbf{12} Durum makineleri · \textbf{16} Yazılım mimarisi · \textbf{15} Haberleşme ve mesaj protokolü · \textbf{19} Bileşen envanteri & 6 rapor \newline 25.12 Cuma & 27.12.2026 \\
+\bottomrule
+\end{tabularx}
+
+\vspace{3pt}
+ÖTR bağı: Ö3 yazılım tasarımı (20 puan) + Ö4 yöntem (25 puan). Konu 18 için literatür klasöründe kaynak yok; kaynak belirlemek departman liderinin işi.
+
+%------------------------------------------------------------------
+\section{6 · Departmanlar arası aktarımlar}
+
+Takvimin kırılgan yeri burası: bir departman geç kalırsa diğeri bekler.
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.1cm} >{\raggedright\arraybackslash}p{2.2cm} X@{}}
+\toprule
+\textbf{Ne zaman} & \textbf{Kimden kime} & \textbf{Ne aktarılır} \\
+\midrule
+H1 içi & Meka \textrightarrow\ Avi & Konu 1, 2, 3'ten çıkan kütle v0, atalet ve statik tork tahmini. Avi konu 2'de aynı hesabı bağımsız yapar; fark \%10'u geçerse neden birlikte aranır. \\
+H1 sonu & Kodi \textrightarrow\ Avi & Konu 3'ten çıkan piksel boyutu hesabı (15 m'de 20 cm balon). Avi'nin H3'teki kamera seçimine girdi. \\
+H2 sonu & Meka \textrightarrow\ Kaptan & Atış modülü aday tablosu. \textbf{Seçimi kaptan yapar}, tüm departmanların çıktısına bakarak. \\
+H3 içi & Avi $\leftrightarrow$ Kodi & Kamera ve işlemci ön seçimi birlikte kararlaştırılır. \\
+H3 sonu & Meka \textrightarrow\ hat & M1 v1 ONAYLI olur; sonraki iş paketleri buna dayanır. \\
+\bottomrule
+\end{tabularx}
+
+%------------------------------------------------------------------
+\section{7 · Yük dağılımı}
+
+\begin{tabularx}{\linewidth}{@{}X c c c c c@{}}
+\toprule
+\textbf{Departman} & \textbf{H1} & \textbf{H2} & \textbf{H3} & \textbf{Ocak} & \textbf{Toplam} \\
+\midrule
+Mekanik & 5 & 2 & -- & 3 & 10 konu \\
+Aviyonik & 4 & 6 & 4 & -- & 14 konu \\
+Yazılım ve GÖ & 4 & 4 & 6 & -- & 14 konu \\
+\midrule
+\textbf{Haftalık toplam} & \textbf{13} & \textbf{12} & \textbf{10} & \textbf{3} & \textbf{38 konu} \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\uyari{\textbf{Rapor sayısı konu sayısı değildir.} Rapor sayısı = kişi $\times$ konu. Bir konuyu iki kişi alırsa iki rapor gelir ve kaptan denetimi iki katına çıkar. İlk haftalarda kişi başı bir konu verilmesinin nedeni budur.}
+
+%------------------------------------------------------------------
+\section{8 · Takvime girmemiş konular}
+
+Rehber listelerinde olup üç haftalık plana yerleştirilmemiş konular. Hepsi ÖTR'ye girdi verir; H4 planlanırken yerleri belirlenmeli.
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.6cm} X@{}}
+\toprule
+\textbf{Konu} & \textbf{Neden gerekli} \\
+\midrule
+Meka 15 & Malzeme seçimi (Al, çelik, PLA/PETG/ABS, karbon takviye). M1 ve M2'deki bileşen tablosunun ``özellik'' sütunu bundan çıkar. \\
+Meka 20 & Hazır bileşen araştırması. Sis'in malzeme listesi ve bütçesi buna dayanır. \\
+Meka 21 & Teknik görselleştirme (render, patlatılmış görünüş). ÖTR \S3.2 3B model görseli istiyor. \\
+Avi 15 & KiCad şematiği. Yalnızca kendi kart tasarlanacaksa gerekli; \textbf{bu karar henüz verilmedi.} \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+{\color{gri}\small Günlük takip: ClickUp, \emph{Semrük Defence – Çelikkubbe 2027 $>$ Eğitim Dönemi}. Süreç: Kaptan İşletme Kılavuzu v2. Konu listelerinin aslı: depo, \texttt{ogrenme/10\_meka.md}, \texttt{11\_avi.md}, \texttt{12\_kodi.md}.}
+
+\end{document}
