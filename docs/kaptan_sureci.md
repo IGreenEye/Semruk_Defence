@@ -143,6 +143,8 @@ Gelecek hafta: <departman başına konu numaraları>. Görevler Pazartesi açıl
 
 **K-03 · Takip ClickUp'a taşındı (05.12.2026).** Eğitim takibi ClickUp'ta yürür. Durum Tablosu'ndaki denetim ve eşleme sekmeleri arşivdir. ÖTR hattı ÖTR yazımına gelindiğinde taşınacak.
 
+**K-04 · Takvim sınav programına göre kaydırıldı (06.12.2026).** EED 2026–2027 güz sınav programı plana işlendi. Sınav haftalarında çalışma yoktur: 2. ara sınav ve lab sınavı 07–11.12, finaller 04–15.01, bütünleme 18–22.01; ayrıca 28.12–03.01 final hazırlığına bırakıldı. Yeni düzen: **H1 14–20.12, H2 21–27.12, H3 25–31.01.2027.** Mekanik M1 v1'i H2'de yazar, konu 4 ve 16 aynı hafta yürür; **M1 v1 kapısı 27.12 → 03.01.2027.** Mekanik'in 6, 7, 17. konuları 17.01 yerine H3'e alındı. Sonraki kilometre taşları bir–iki hafta kaydı; telafi yarıyıl tatiline (25.01–14.02) yaslanıyor. Dış tarihler değişmedi: son başvuru 28.02.2027, ÖTR yükleme 17.03.2027. **Tampon tükendi; bundan sonraki gecikme emilemez.**
+
 ## 11. Bekleyen kurulum işleri
 
 1. Üyeleri davet et: Sıla Doğan, Sezen Ezgi Eroğlu, Oğuzhan Şamil Avan ve kalan üç kişi.

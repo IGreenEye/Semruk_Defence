@@ -34,9 +34,10 @@ Bu seçimler **ÖN SEÇİM**'dir. Takvim: A1 v0 31.01 → §3.3 07.02 → A2 v0 
 | 20 | Tedarik araştırması: datasheet, fiyat, stok, teslim süresi, alternatif parça | ronanım tablosu; Sis'in malzeme listesi | Her ana parça için iki alternatifi fiyatı ve kaynağıyla tabloya koyarsın | [ ] |
 
 ## 2. 3 haftalık plan (Proje Planı H1–H3)
-- **Hafta 1:** konu 1, 2, 5, 19; Meka'nın kütle v0'ı geldiyse ilk tork tahmini.
-- **Hafta 2:** konu 3, 4, 6, 7, 12, 14; e-stop zinciri ve güç hattı blok şemaya işlenir.
-- **Hafta 3:** konu 8, 9, 16, 20; Kodi ile kamera ve işlemci ön seçimi. Ardından H4'te kavramsal blok şema.
+- **Hafta 1 (14–20.12.2026):** konu 1, 2, 5, 19; Meka'nın kütle v0'ı geldiyse ilk tork tahmini.
+- **Hafta 2 (21–27.12.2026):** konu 3, 4, 6, 7, 12, 14; e-stop zinciri ve güç hattı blok şemaya işlenir.
+- **Sınav dönemi (28.12.2026–22.01.2027):** çalışma yok (K-04).
+- **Hafta 3 (25–31.01.2027):** konu 8, 9, 16, 20; Kodi ile kamera ve işlemci ön seçimi. Ardından H4'te kavramsal blok şema.
 
 **Öğrenme kanıtı:** Her konu için 1 sayfalık çözülmüş örnek → rrive (04_Elektronik). Hedef: 13.12.2026.
 Her konu bitince **Öğrenme Geri rönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; rrive: 15 Öğrenme Geri rönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: rurum Tablosu, departmanın denetim sekmesi.

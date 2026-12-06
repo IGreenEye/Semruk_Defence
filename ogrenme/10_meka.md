@@ -37,9 +37,10 @@ Bu değerler **ÖN SEÇİM**'dir. Takvim: M1 v1 27.12 → M2 v0 24.01 → 3B mod
 **Roket deneyiminle köprü:** CG, yük ve dayanım benzer; fark dönen kütle, atalet ve nişan alma kararlılığıdır.
 
 ## 2. 3 haftalık plan (Proje Planı H1–H3)
-- **Hafta 1:** konu 1, 2, 3, 5; CAD pratiği (11).
-- **Hafta 2:** konu 4, 16; atış modülü aday tablosu (katalog ve literatürden).
-- **Hafta 3 (21–27.12):** eğitim yok; M1 v1 yazılır (kaptan kararı K-01, 05.12.2026). Konu 6, 7, 17 Ocak'a taşındı (17.01.2027).
+- **Hafta 1 (14–20.12.2026):** konu 1, 2, 3, 5; CAD pratiği (11).
+- **Hafta 2 (21–27.12.2026):** konu 4, 16; atış modülü aday tablosu (katalog ve literatürden). **Aynı hafta M1 v1 yazılır** (K-01, K-04); bu iki konu M1 v1'in içeriğidir.
+- **Sınav dönemi (28.12.2026–22.01.2027):** çalışma yok; final hazırlığı, finaller ve bütünleme. **M1 v1 kapısı 03.01.2027**, o hafta yalnızca kaptan incelemesi yapılır.
+- **Hafta 3 (25–31.01.2027):** konu 6, 7, 17 (K-04). M2 v0 öncesinde tamamlanır.
 
 **Öğrenme kanıtı:** Her konu için 1 sayfalık "çözülmüş örnek" → Drive (03_Mekanik). Hedef tarihler konu konu Durum Tablosu → Eğitim Eşleme, G sütunundadır (H1 13.12, H2 20.12, Ocak 17.01.2027).
 Her konu bitince **Öğrenme Geri Dönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; Drive: 15 Öğrenme Geri Dönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: Durum Tablosu, departmanın denetim sekmesi.
