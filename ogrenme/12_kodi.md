@@ -33,10 +33,9 @@ Takvim: durum makinesi taslağı 27.12 → yazılım tablosu ve arayüz şeması
 | 8 | Takip yöntemleri: Kalman filtresi, SORT ailesi | Ö3 takip bileşeni, Aşama-2 | Yöntem farkını ve hareketli hedefte kullanımını diyagramla açıklarsın | [ ] |
 
 ## 2. 3 haftalık plan (Proje Planı H1–H3)
-- **Hafta 1 (14–20.12.2026):** konu 1, 3, 4 (renk uzayları, kamera geometrisi, mesafe tahmini); konu 18'e başla.
-- **Hafta 2 (21–27.12.2026):** konu 5, 8 (hazır modeller, takip); konu 18 ve 12 – Aşama-1 diyagram taslağı.
-- **Sınav dönemi (28.12.2026–22.01.2027):** çalışma yok (K-04).
-- **Hafta 3 (25–31.01.2027):** konu 13, 14, 12 (güvenli yazılım, arayüz, durum makineleri); konu 16, 15, 19. Ardından H4'te yazılım mimarisi taslağı.
+- **Hafta 1 (07–13.12.2026):** konu 1, 3, 4 (renk uzayları, kamera geometrisi, mesafe tahmini); konu 18'e başla.
+- **Hafta 2 (14–20.12.2026):** konu 5, 8 (hazır modeller, takip); konu 18 ve 12 – Aşama-1 diyagram taslağı.
+- **Hafta 3 (21–27.12.2026):** konu 13, 14, 12 (güvenli yazılım, arayüz, durum makineleri); konu 16, 15, 19. Eğitim 27.12'de biter; sınav dönemi 28.12–22.01 çalışmasızdır (K-06). Ardından yarıyıl tatilinde yazılım mimarisi taslağı.
 
 **Öğrenme kanıtı:** riyagram taslakları, hesap sayfaları ve bileşen karşılaştırmaları → rrive (05_Yazılım). Hedef: 13.12.2026.
 Her konu bitince **Öğrenme Geri rönüt Raporu** doldurulur (`sablonlar/ogrenme_raporu.md`; rrive: 15 Öğrenme Geri rönüt Raporu Şablonu). Üye raporu departman liderine gider, lider karar verir, kaptan onaylar; liderin raporuna kaptan karar verir. Takip: rurum Tablosu, departmanın denetim sekmesi.

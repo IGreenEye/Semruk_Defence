@@ -45,13 +45,13 @@ Görev = bir kişi × bir konu. Ad konu numarasını taşır (`Meka-01`, `Avi-05
 
 | Dönem | Düzen | Süre |
 |---|---|---|
-| Finallere kadar | Her Cumartesi | 10:00-16:00 (6 saat) |
-| Yarıyıl tatili (25.01-14.02) | Seanslar sürer | kaptan belirler |
+| Eğitim dönemi (07-27.12) | Her Cumartesi | 10:00-16:00 (6 saat) |
+| Yarıyıl tatili (25.01-14.02) | Birebir; uzaktakilerle uzaktan | kaptan belirler |
 | Bahar dönemi (16.02 sonrası) | Cumartesi *ve* Pazar | 10:00-17:00 (haftada 14 saat) |
 
-**Seans takvimi:** 12.12 kurulum - **19.12 H1** - **26.12 H2** - 02.01, 09.01, 16.01 yok (final hazırlığı, finaller) - 23.01 serbest - **30.01 H3** - 06.02 ve 13.02 tatil seansları.
+**Seans takvimi:** **12.12 H1** - **19.12 H2** - **26.12 H3** - 28.12-22.01 seans yok (final hazırlığı, finaller, bütünleme) - 25.01'den itibaren birebir ve uzaktan çalışma. **Eğitim dönemi 27 Aralık'ta biter.**
 
-**Perşembe akşamı (20 dk):** görevleri üç listede aç, bitiş tarihi **seans günü**, hafta etiketi ekli. Duyuru görevine föyü ekle. Liderlerden konu dağılımını iste; seansa dağılım belli gelsin. **İlk haftalarda kişi başı bir konu** - rapor sayısı kişi x konudur.
+**Hafta içi hazırlık (Perşembe akşamı, 20 dk):** görevleri üç listede aç, bitiş tarihi **seans günü**, hafta etiketi ekli. Duyuru görevine föyü ekle. Liderlerden konu dağılımını iste; seansa dağılım belli gelsin. **İlk haftalarda kişi başı bir konu** - rapor sayısı kişi x konudur.
 
 **Cumartesi 10:00-16:00:**
 - 10:00-10:20 açılış: haftanın konuları, teslim ölçütü, devredenler.
@@ -147,7 +147,7 @@ Gelecek seans: <tarih>, 10:00-16:00. Konular: <departman başına konu numaralar
 
 **K-03 · Takip ClickUp'a taşındı (05.12.2026).** Eğitim takibi ClickUp'ta yürür. Durum Tablosu'ndaki denetim ve eşleme sekmeleri arşivdir. ÖTR hattı ÖTR yazımına gelindiğinde taşınacak.
 
-**K-04 · Takvim sınav programına göre kaydırıldı (06.12.2026).** EED 2026–2027 güz sınav programı plana işlendi. Sınav haftalarında çalışma yoktur: 2. ara sınav ve lab sınavı 07–11.12, finaller 04–15.01, bütünleme 18–22.01; ayrıca 28.12–03.01 final hazırlığına bırakıldı. Yeni düzen: **H1 14–20.12, H2 21–27.12, H3 25–31.01.2027.** Mekanik M1 v1'i H2'de yazar, konu 4 ve 16 aynı hafta yürür; **M1 v1 kapısı 27.12 → 03.01.2027.** Mekanik'in 6, 7, 17. konuları 17.01 yerine H3'e alındı. Sonraki kilometre taşları bir–iki hafta kaydı; telafi yarıyıl tatiline (25.01–14.02) yaslanıyor. Dış tarihler değişmedi: son başvuru 28.02.2027, ÖTR yükleme 17.03.2027. Tampon dar: Ö7 ile son başvuru aynı güne denk geliyor. K-05'teki ortak seans düzeni (bahar döneminde haftada 14 saat) bu darlığı taşınabilir kılıyor; dayanak 21-22.02 ile 28.02-01.03 hafta sonları ve yarıyıl tatilidir.
+**K-04 · Takvim sınav programına göre kaydırıldı (06.12.2026).** EED 2026–2027 güz sınav programı plana işlendi. Sınav haftalarında çalışma yoktur: 2. ara sınav ve lab sınavı 07–11.12, finaller 04–15.01, bütünleme 18–22.01; ayrıca 28.12–03.01 final hazırlığına bırakıldı. Yeni düzen: **H1 14–20.12, H2 21–27.12, H3 25–31.01.2027.** Mekanik M1 v1'i H2'de yazar, konu 4 ve 16 aynı hafta yürür; **M1 v1 kapısı 27.12 → 03.01.2027.** Mekanik'in 6, 7, 17. konuları 17.01 yerine H3'e alındı. Sonraki kilometre taşları bir–iki hafta kaydı; telafi yarıyıl tatiline (25.01–14.02) yaslanıyor. Dış tarihler değişmedi: son başvuru 28.02.2027, ÖTR yükleme 17.03.2027. K-06 ile eğitim dönemi Aralık'a sığdığı için tampon geri geldi: Ö7 yeniden 21.02'de, son başvurudan bir hafta önce. Dayanak yarıyıl tatili (25.01-14.02) ile 21-22.02 ve 28.02-01.03 hafta sonlarıdır.
 
 ## 11. Bekleyen kurulum işleri
 
@@ -158,3 +158,5 @@ Gelecek seans: <tarih>, 10:00-16:00. Konular: <departman başına konu numaralar
 5. ÖTR hattı (Ö0–Ö9, R01–R18, kararlar, riskler, Soru & Cevap) ikinci fazda ClickUp'a eklenecek.
 
 **K-05 · Çalışma ortak seansa taşındı (06.12.2026).** Eğitim, dağıtılmış bireysel ödev yerine takım kaptanının bizzat gözetimindeki ortak seanslarda yürür. Finallere kadar **her Cumartesi 10:00-16:00**; yarıyıl tatilinde seanslar sürer (toplantı ve ödevler ClickUp'ta); bahar döneminde **Cumartesi ve Pazar 10:00-17:00**, haftada 14 saat. Teslim günü Cuma değil seans günüdür; inceleme ve onay seansın son yarım saatinde yüz yüze yapılır, ama ClickUp kaydı yine tutulur. 1. hafta seansı **19.12.2026**.
+
+**K-06 · Eğitim hafta sonuna alındı, üç hafta Aralık'a sığdı (06.12.2026).** Çalışma hafta içi değil hafta sonu yapılacağı için sınav haftası kaybedilmiyor: sınavlar hafta içi biter, 12-13 Aralık hafta sonu çalışmaya açıktır. Yeni düzen: **H1 07-13.12 (seans 12.12), H2 14-20.12 (seans 19.12), H3 21-27.12 (seans 26.12).** K-04'ün Ocak'a ittiği üçüncü hafta geri geldi; Mekanik M1 v1'i özgün planına göre H3'te yazar (K-01). Mekanik'in 6, 7 ve 17. konuları yarıyıl tatiline alındı ve kaptanla birebir çalışılacak. **Eğitim dönemi 27.12.2026'da biter.** 28.12-22.01 çalışma yoktur. Yarıyıl tatilinde (25.01-14.02) toplu seans yerine şehirde kalanlarla birebir, memleketine gidenlerle uzaktan çalışılır. Hafta içi fazladan çalışmak serbesttir, ama teslim ölçütü seansta yazılandır. Kilometre taşları: M1 v1 03.01 (değişmedi), T0 v2 24.01, M2 v0 31.01, A1 v0 07.02, tüm bölümler taslak 14.02, Ö7 **21.02** - son başvurudan bir hafta önce.
